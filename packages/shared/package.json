@@ -1,0 +1,22 @@
+{
+  "name": "@agora/shared",
+  "version": "1.0.0",
+  "description": "Shared utilities and configurations for Agora apps",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint . --ext .ts,.tsx",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.0.0",
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/client-s3": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.0.10",
+    "@types/react-native": "~0.79.0",
+    "typescript": "~5.8.3"
+  },
+  "private": true
+} 

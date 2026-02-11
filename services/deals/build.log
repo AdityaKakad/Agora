@@ -1,0 +1,36 @@
+
+> agora-deals-service@1.0.0 build
+> npx tsc
+
+src/services/CrossBusinessBundleService.ts(182,27): error TS2339: Property 'update' does not exist on type 'DynamoDBDocumentClient'.
+src/services/CrossBusinessBundleService.ts(244,21): error TS2503: Cannot find namespace 'DynamoDB'.
+src/services/CrossBusinessBundleService.ts(259,42): error TS2339: Property 'query' does not exist on type 'DynamoDBDocumentClient'.
+src/services/CrossBusinessBundleService.ts(417,27): error TS2339: Property 'put' does not exist on type 'DynamoDBDocumentClient'.
+src/services/CrossBusinessBundleService.ts(450,21): error TS2503: Cannot find namespace 'DynamoDB'.
+src/services/CrossBusinessBundleService.ts(461,42): error TS2339: Property 'query' does not exist on type 'DynamoDBDocumentClient'.
+src/services/CrossBusinessBundleService.ts(508,42): error TS2339: Property 'get' does not exist on type 'DynamoDBDocumentClient'.
+src/services/CrossBusinessBundleService.ts(524,42): error TS2339: Property 'scan' does not exist on type 'DynamoDBDocumentClient'.
+src/services/CrossBusinessBundleService.ts(617,27): error TS2339: Property 'update' does not exist on type 'DynamoDBDocumentClient'.
+src/services/PartnershipService.ts(232,27): error TS2339: Property 'update' does not exist on type 'DynamoDBDocumentClient'.
+src/services/PartnershipService.ts(265,21): error TS2503: Cannot find namespace 'DynamoDB'.
+src/services/PartnershipService.ts(280,43): error TS2339: Property 'query' does not exist on type 'DynamoDBDocumentClient'.
+src/services/PartnershipService.ts(283,22): error TS2503: Cannot find namespace 'DynamoDB'.
+src/services/PartnershipService.ts(292,43): error TS2339: Property 'query' does not exist on type 'DynamoDBDocumentClient'.
+src/services/PartnershipService.ts(351,42): error TS2339: Property 'get' does not exist on type 'DynamoDBDocumentClient'.
+src/services/PartnershipService.ts(458,42): error TS2339: Property 'get' does not exist on type 'DynamoDBDocumentClient'.
+src/services/PartnershipService.ts(481,27): error TS2339: Property 'put' does not exist on type 'DynamoDBDocumentClient'.
+src/services/PartnershipService.ts(531,25): error TS2339: Property 'put' does not exist on type 'DynamoDBDocumentClient'.
+src/services/StoreProfileService.ts(144,27): error TS2339: Property 'put' does not exist on type 'DynamoDBDocumentClient'.
+src/services/StoreProfileService.ts(185,42): error TS2339: Property 'update' does not exist on type 'DynamoDBDocumentClient'.
+src/services/StoreProfileService.ts(208,42): error TS2339: Property 'get' does not exist on type 'DynamoDBDocumentClient'.
+src/services/StoreProfileService.ts(359,31): error TS2339: Property 'query' does not exist on type 'DynamoDBDocumentClient'.
+src/services/StoreProfileService.ts(360,31): error TS2339: Property 'scan' does not exist on type 'DynamoDBDocumentClient'.
+src/services/StoreProfileService.ts(570,45): error TS2739: Type '{}' is missing the following properties from type '{ categories: { name: string; count: number; }[]; features: { name: string; count: number; }[]; priceRanges: { range: string; count: number; }[]; }': categories, features, priceRanges
+src/services/StoreProfileService.ts(602,34): error TS2339: Property 'coordinates' does not exist on type '{ address: string; city: string; distance?: number | undefined; }'.
+src/services/StoreProfileService.ts(606,34): error TS2339: Property 'coordinates' does not exist on type '{ address: string; city: string; distance?: number | undefined; }'.
+src/services/StoreProfileService.ts(607,34): error TS2339: Property 'coordinates' does not exist on type '{ address: string; city: string; distance?: number | undefined; }'.
+src/services/StoreProfileService.ts(644,9): error TS2739: Type 'Record<string, any>' is missing the following properties from type '{ categories: { name: string; count: number; }[]; features: { name: string; count: number; }[]; priceRanges: { range: string; count: number; }[]; }': categories, features, priceRanges
+src/services/StoreProfileService.ts(721,9): error TS2561: Object literal may only specify known properties, but 'featured' does not exist in type 'StoreSearchFilters'. Did you mean to write 'features'?
+src/services/StoreProfileService.ts(798,42): error TS2339: Property 'query' does not exist on type 'DynamoDBDocumentClient'.
+src/services/StoreProfileService.ts(819,42): error TS2339: Property 'query' does not exist on type 'DynamoDBDocumentClient'.
+src/services/StoreProfileService.ts(840,42): error TS2339: Property 'query' does not exist on type 'DynamoDBDocumentClient'.

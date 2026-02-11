@@ -1,0 +1,1 @@
+export { AGORA_CONFIG } from './config'; 

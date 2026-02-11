@@ -1,0 +1,28 @@
+{
+  "name": "@agora/analytics",
+  "version": "1.0.0",
+  "description": "Agora Analytics Service - Business Intelligence and Analytics API",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.478.0",
+    "@aws-sdk/lib-dynamodb": "^3.478.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.131",
+    "@types/node": "^20.10.5",
+    "@types/uuid": "^9.0.7",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "jest": "^29.7.0"
+  },
+  "keywords": ["analytics", "business-intelligence", "aws", "serverless"],
+  "author": "Agora Team",
+  "license": "MIT"
+} 

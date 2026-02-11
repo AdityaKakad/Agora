@@ -1,0 +1,45 @@
+{
+  "name": "agora",
+  "version": "1.0.0",
+  "description": "AI-powered competitive negotiation marketplace",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "start:business": "cd apps/business && npm start",
+    "start:customer": "cd apps/customer && npm start",
+    "start:business:web": "cd apps/business && npm run web",
+    "start:customer:web": "cd apps/customer && npm run web",
+    "install:all": "npm install && npm install --workspaces",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "clean": "npm run clean --workspaces"
+  },
+  "devDependencies": {
+    "@types/node": "^20.5.9",
+    "concurrently": "^8.2.0",
+    "typescript": "^5.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/agora.git"
+  },
+  "keywords": [
+    "ai",
+    "negotiation",
+    "deals",
+    "commerce",
+    "marketplace",
+    "react-native"
+  ],
+  "author": "Aditya Kakad",
+  "license": "MIT"
+}
